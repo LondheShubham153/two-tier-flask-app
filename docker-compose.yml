@@ -24,7 +24,7 @@ services:
     image: trainwithshubham/two-tier-flask-app:latest
     container_name: flask-app
     ports:
-      - "5000:5000"
+      - "80:5000"
     environment:
       MYSQL_HOST: mysql
       MYSQL_USER: ${MYSQL_USER:-admin}
